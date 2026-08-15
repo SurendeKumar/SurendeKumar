@@ -231,13 +231,13 @@ A Retrieval-Augmented Generation application demonstrating document ingestion, c
 
 An AI agent capable of interacting with external tools and APIs to perform real-world tasks.
 
-### 🔹 Multi-Agent Research System
+### 🔹 Multi-Agent System
 
-A multi-agent architecture using specialized agents for research, analysis, validation, and response generation.
+A multi-agent architecture using specialized agents for search, analysis, validation, and response generation.
 
 ### 🔹 Azure Multi-Agent AI Platform
 
-A production-oriented multi-agent solution integrating **Microsoft Azure, Microsoft Foundry, RAG, orchestration, evaluation, monitoring, and security**.
+A production-oriented multi-agent solution integrating **Microsoft Foundry, RAG, orchestration, evaluation, monitoring, and security**.
 
 ---
 
