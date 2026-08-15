@@ -41,7 +41,7 @@ Led the design and deployment of multiple **production-grade AI systems**, trans
 - Architected and owned cloud-native AI/ML services on **Microsoft Azure**, using Dockerized FastAPI services, Azure Functions, Azure Web Apps, Azure Blob Storage, Azure Cosmos DB, and Azure Event Grid for reliable, event-driven processing.
 - Migrated the **Book Element Prediction** system from Random Forest classifiers to an **Azure OpenAI-powered LLM architecture**, improving prediction accuracy by **35%** and enabling automated model updates through MLOps pipelines.
 - Designed and deployed **LLM-driven document analysis and reference automation systems**, reducing manual editorial effort by **40%** while improving compliance with publishing standards.
-- Built a scalable **image accessibility platform** using LLMs to generate alternative text, supporting compliance with **European Accessibility Act (EAA)** requirements and integration with external CMS platforms.
+- Built a scalable **image accessibility platform** using LLMs to generate alternative text, supporting compliance with **European Accessibility Act (EAA)** requirements.
 - Designed a cost-optimized **file lifecycle and archival platform** using Azure Blob Storage, automating retention policies, archival workflows, and parallel blob rehydration for urgent retrieval scenarios.
 - Established **CI/CD pipelines and modular Python packages** supporting the end-to-end ML lifecycle, including model versioning, deployment, monitoring, and rollback strategies.
 - Applied cloud-native and production engineering practices to make AI/ML solutions **scalable, maintainable, and operationally reliable**.
