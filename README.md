@@ -197,8 +197,9 @@ Built a strong foundation in **data analytics, application development, data int
 
 I'm currently deepening my expertise in **production-grade AI agents and multi-agent systems**.
 
-- 🔄 **Microsoft AI-103 — Currently Preparing**
-- 🎯 **Microsoft AI-500 — Planned**
+- 🔄 **[Microsoft AI-103](https://msftuniversity.com/exam/ai-103) — Currently Preparing**
+- 🎯 **[Microsoft AI-300](https://msftuniversity.com/exam/ai-300) — Planned**
+- 🎯 **[Microsoft AI-500](https://msftuniversity.com/exam/ai-500) — Planned**
 
 Current areas of focus include:
 
