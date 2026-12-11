@@ -24,7 +24,7 @@ I'm particularly interested in transforming complex business challenges into pra
 ## 💼 Professional Experience
 
 ### Senior AI & Automation Engineer
-**Current Role | 5+ months**
+**Current Role**
 
 Working on **Agentic AI, intelligent automation, and LLM-powered solutions**, with a focus on designing AI-driven workflows and multi-agent systems to automate complex business processes.
 
